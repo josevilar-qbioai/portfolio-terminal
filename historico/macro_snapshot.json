@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 07:08",
+  "updated": "2026-12-23 07:08",
   "indicadores": {
     "VIX": {
       "nombre": "VIX Volatilidad",
@@ -18,7 +18,7 @@
       "decimales": 2,
       "chg_unit": "%",
       "valor": 7349.16,
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "chg_1d": 0.66,
       "chg_1sem": 5.22,
       "chg_1mes": 2.42
@@ -29,7 +29,7 @@
       "decimales": 2,
       "chg_unit": "%",
       "valor": 25017.28,
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "chg_1d": 0.52,
       "chg_1sem": 7.33,
       "chg_1mes": 4.77
@@ -72,11 +72,11 @@
       "unidad": "",
       "decimales": 4,
       "chg_unit": "%",
-      "valor": 1.0686,
-      "fecha": "2026-12-22",
-      "chg_1d": 0.05,
-      "chg_1sem": -0.53,
-      "chg_1mes": -2.61
+      "valor": 1.0688,
+      "fecha": "2026-12-23",
+      "chg_1d": -0.18,
+      "chg_1sem": -0.67,
+      "chg_1mes": -2.02
     },
     "USDIDX": {
       "nombre": "Índice USD (DXY)",
@@ -84,7 +84,7 @@
       "decimales": 2,
       "chg_unit": "%",
       "valor": 106.31,
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "chg_1d": 0.14,
       "chg_1sem": 0.56,
       "chg_1mes": 2.41
@@ -94,33 +94,33 @@
       "unidad": "",
       "decimales": 2,
       "chg_unit": "%",
-      "valor": 3610.7,
-      "fecha": "2026-12-22",
-      "chg_1d": -0.69,
-      "chg_1sem": -3.41,
-      "chg_1mes": 2.71
+      "valor": 3608.6,
+      "fecha": "2026-12-23",
+      "chg_1d": 0.04,
+      "chg_1sem": -0.83,
+      "chg_1mes": -1.17
     },
     "OIL": {
       "nombre": "Petróleo WTI (USD/bbl)",
       "unidad": "",
       "decimales": 2,
       "chg_unit": "%",
-      "valor": 81.68,
-      "fecha": "2026-12-22",
-      "chg_1d": -0.32,
-      "chg_1sem": 7.36,
-      "chg_1mes": -2.74
+      "valor": 83.44,
+      "fecha": "2026-12-23",
+      "chg_1d": -1.07,
+      "chg_1sem": 6.51,
+      "chg_1mes": 4.08
     },
     "COPPER": {
       "nombre": "Cobre (USD/lb)",
       "unidad": "",
       "decimales": 4,
       "chg_unit": "%",
-      "valor": 5.461,
-      "fecha": "2026-12-22",
-      "chg_1d": 0.83,
-      "chg_1sem": 4.15,
-      "chg_1mes": -0.29
+      "valor": 5.4325,
+      "fecha": "2026-12-23",
+      "chg_1d": 0.82,
+      "chg_1sem": 4.02,
+      "chg_1mes": -3.46
     },
     "URANIUM": {
       "nombre": "Uranio · Cameco (USD)",
@@ -128,7 +128,7 @@
       "decimales": 2,
       "chg_unit": "%",
       "valor": 67.38,
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "chg_1d": -0.62,
       "chg_1sem": 5.99,
       "chg_1mes": 9.99
@@ -138,11 +138,11 @@
       "unidad": "",
       "decimales": 3,
       "chg_unit": "%",
-      "valor": 3.622,
-      "fecha": "2026-12-22",
-      "chg_1d": 3.52,
-      "chg_1sem": -5.97,
-      "chg_1mes": 6.19
+      "valor": 3.536,
+      "fecha": "2026-12-23",
+      "chg_1d": -1.2,
+      "chg_1sem": -9.26,
+      "chg_1mes": 11.06
     },
     "XLU": {
       "nombre": "Utilities EEUU (XLU)",
@@ -150,7 +150,7 @@
       "decimales": 2,
       "chg_unit": "%",
       "valor": 42.84,
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "chg_1d": 0.52,
       "chg_1sem": 2.46,
       "chg_1mes": 0.42
@@ -172,7 +172,7 @@
       "decimales": 2,
       "chg_unit": "%",
       "valor": 72.61,
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "chg_1d": 1.94,
       "chg_1sem": 10.12,
       "chg_1mes": 8.23
@@ -183,7 +183,7 @@
       "decimales": 2,
       "chg_unit": "%",
       "valor": 132.9,
-      "fecha": "2026-12-21",
+      "fecha": "2026-12-22",
       "chg_1d": -0.82,
       "chg_1sem": 9.83,
       "chg_1mes": 11.02
@@ -193,11 +193,11 @@
       "unidad": "",
       "decimales": 0,
       "chg_unit": "%",
-      "valor": 44747.39,
-      "fecha": "2026-12-22",
-      "chg_1d": -0.53,
-      "chg_1sem": -0.06,
-      "chg_1mes": -24.95
+      "valor": 47257.04,
+      "fecha": "2026-12-23",
+      "chg_1d": 5.05,
+      "chg_1sem": 5.55,
+      "chg_1mes": -20.74
     },
     "SPREAD": {
       "nombre": "Curva tipos 10Y−13W",
